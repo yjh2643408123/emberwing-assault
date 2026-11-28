@@ -1,0 +1,17 @@
+.godot/
+build/
+__pycache__/
+*.pyc
+android/
+*.apk
+*.aab
+*.idsig
+keystore/
+*.keystore
+*.jks
+*.tmp
+.DS_Store
+export.cfg
+*~
+*.translation
+.import_tmp/
